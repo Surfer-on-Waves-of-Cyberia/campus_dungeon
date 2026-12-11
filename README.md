@@ -82,29 +82,6 @@ NPC-Namen können vollständig oder als Kurzname eingegeben werden. Beispielswei
   - `fix:` und `docs:` sind am Ende als unnötig zusammenzufassen.
 - Da der Runner für persönliche Forks nicht eingestellt ist, muss es nach jedem Push mit `mvn clean test` manuell getestet werden.
 
-## Checklisten für die Bewertung
-
-**Abgabetermin:** 20. Juli 2026, 23:59 Uhr MEZ
-
-- [x] **Mindestgröße:** mindestens 4 Personen.
-- [x] **Repository:** *eigenes* Projekt-Repository in Gruppe von Projekten.
-- [x] **Namenskonvention:** eindeutiger Gruppenname.
-- [x] **CI/CD:** `.gitlab-ci.yml` im ersten Commit erstellt und angepasst.
-- [x] **Runner:** der Runner `#3907 (-JK4GOkP)`.
-- [ ] **team.csv:** Die Datei ist im letzten Commit des `master`/`main`-Branches absolut aktuell.
-- [x] **Test-Isolierung:** Alle Unittest-Dateien liegen in einer eigenen Verzeichnishierarchie (z. B. `src/test/**`). 
-
-### Checkliste Vlad (frei für alle kopierbar und nutzbar)
-
-Jede Person wird einzeln bewertet. Die Bewertung basiert ausschließlich auf Commits, die vom letzten Commit des Haupt-Branches (`master`/`main`) erreichbar sind. Offene Branches oder "Squash-Commits" zählen nicht!
-
-- [x] **Branching:** Mindestens einen eigenen Branch angelegt.
-- [x] **Merging:** Mindestens 2 Merges des eigenen Branches in den Standard-Branch (`master`/`main`) durchgeführt.
-- [x] **Commit-Volumen:** Mindestens 50 eigene Commits und dabei mindestens die Hälfte von der maximalen Anzahl an Commits innerhalb des Teams.
-- [ ] **Refactoring-Anteil:** mindestens 20% der Commits, *keine* funktionalen Änderungen.
-- [ ] **Unittest-Anteil:** mindestens 20% der Commits, betrifft Dateien mit der Namenskonvention `*Test.*`.
-- [ ] **Clean Commits & CI-Pipeline:** keine Squash-Commits und keine nicht von CI/CD geprüfte Commits.
-
 ## Hinweise zur Vorlage
 
 Die ursprüngliche Projekt-Vorlage mit Setup-Anleitung (Fork-Anleitung, team.csv-Format etc.) befindet sich weiterhin in [`Vorlage.md`].
